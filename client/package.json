@@ -14,7 +14,7 @@
   "dependencies": {},
   "devDependencies": {
     "typescript": "^5.3.0",
-    "rimraf": "^5.0.0",
+    "rimraf": "^6.1.4",
     "@types/node": "^20.0.0"
   },
   "files": [
